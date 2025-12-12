@@ -1,0 +1,58 @@
+/* 전체 레이아웃 */
+body {
+    font-family: "Arial Black", sans-serif;
+    background: url('/static/camo-pattern.jpg') repeat;
+    color: #ddd;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+/* 전체 컨테이너 */
+#container {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    height: 80vh;
+    justify-content: space-between;
+}
+
+/* 지도 스타일 */
+#map {
+    width: 65%;
+    height: 100%;
+    border: 5px solid #556B2F;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* 컨트롤 패널 */
+#control-panel {
+    width: 30%;
+    padding: 20px;
+    background-color: rgba(34, 49, 34, 0.9);
+    border: 3px solid #556B2F;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* 입력 필드 & 버튼 */
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 2px solid #556B2F;
+    background-color: rgba(50, 70, 50, 0.8);
+    color: #ddd;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button {
+    background-color: #556B2F;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6B8E23;
+}
